@@ -1,0 +1,35 @@
+
+1. Copy smithGo_Express folder into:
+C:/xampp/htdocs/
+
+2. Open XAMPP Control Panel
+
+3. Start:
+- Apache
+- MySQL
+
+4. Open browser:
+http://localhost/phpmyadmin
+
+5. Create database:
+smithgo_express
+
+6. Create users table:
+CREATE TABLE users(
+id INT AUTO_INCREMENT PRIMARY KEY,
+fullname VARCHAR(100),
+phone VARCHAR(50),
+password VARCHAR(255)
+);
+
+7. Create reviews table:
+CREATE TABLE reviews(
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100),
+rating INT,
+message TEXT,
+created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+8. Open:
+http://localhost/smithGo_Express
